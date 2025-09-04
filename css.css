@@ -1,0 +1,110 @@
+/* Paleta de cores: Roxo Claro (#A77FFF), Roxo Escuro (#4B0082), Branco (#FFFFFF) */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background-color: #FFFFFF;
+  color: #4B0082;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #4B0082;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 5px 10px;
+  transition: background 0.3s, color 0.3s;
+  border-radius: 5px;
+}
+
+nav a.active,
+nav a:hover {
+  background-color: #A77FFF;
+  color: #FFFFFF;
+}
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #A77FFF20;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.skills h2,
+.experiences h2 {
+  color: #A77FFF;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  background-color: #4B0082;
+  color: #FFFFFF;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1 1 200px;
+  text-align: center;
+  transition: transform 0.3s, background-color 0.3s;
+  cursor: default;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background-color: #A77FFF;
+  color: #4B0082;
+}
+
+footer {
+  background-color: #4B0082;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
